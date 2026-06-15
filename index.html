@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aimon — UI/UX Designer & Creative</title>
+  <meta name="description" content="Portfolio of Md Shajedul Islam Aimon — UI/UX Designer & Student crafting beautiful digital experiences." />
+
+  <!-- Netlify form detection -->
+  <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+    <input type="text" name="name" />
+    <input type="email" name="email" />
+    <input type="text" name="subject" />
+    <select name="service"></select>
+    <textarea name="message"></textarea>
+  </form>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Three.js Canvas -->
+<canvas id="three-canvas"></canvas>
+
+<!-- ══════════════════════════════════════════
+     NAV
+══════════════════════════════════════════ -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">Aimon.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#works">Works</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#contact" class="nav-hire">Hire Me</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-badge">
+    <span class="badge-dot"></span>
+    Available for freelance & internships
+  </div>
+
+  <h1 class="hero-headline">
+    <span class="w1">Md Shajedul</span>
+    <span class="w2">Islam Aimon</span>
+    <span class="w3">Designs that<br>feel alive.</span>
+  </h1>
+
+  <p class="hero-sub">
+    <strong>UI/UX Designer</strong> &amp; student building digital experiences
+    that are beautiful, intuitive, and deeply human. Currently open to work.
+  </p>
+
+  <p class="hero-sub" style="margin-top:8px;font-size:.9rem;">
+    → <span id="typed-role" style="color:var(--p);font-weight:600;"></span><span style="color:var(--p);animation:blink 1s infinite;">|</span>
+  </p>
+
+  <div class="hero-ctas">
+    <a href="#works" class="btn-glow">View My Work</a>
+    <a href="#contact" class="btn-outline">Let's Talk →</a>
+  </div>
+
+  <!-- 3D Identity Card -->
+  <div class="hero-card-wrap">
+    <div class="hero-card">
+      <div class="card-row">
+        <div class="card-av">AI</div>
+        <div class="card-status">
+          <span class="status-dot"></span>
+          Open to Work
+        </div>
+      </div>
+      <div class="card-name">Md Shajedul Islam Aimon</div>
+      <div class="card-role">UI/UX Designer · Student · Creative</div>
+      <div class="card-divider"></div>
+      <div class="card-chips">
+        <span class="chip">Figma</span>
+        <span class="chip">Prototyping</span>
+        <span class="chip">User Research</span>
+        <span class="chip">Design Systems</span>
+        <span class="chip">Motion</span>
+      </div>
+      <div class="card-stats">
+        <div class="cs">
+          <div class="cs-num">10+</div>
+          <div class="cs-lbl">Projects</div>
+        </div>
+        <div class="cs">
+          <div class="cs-num">5★</div>
+          <div class="cs-lbl">Rating</div>
+        </div>
+        <div class="cs">
+          <div class="cs-num">∞</div>
+          <div class="cs-lbl">Ideas</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="sh-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     ABOUT
+══════════════════════════════════════════ -->
+<section id="about" class="section">
+  <div class="container section-pad">
+    <span class="eyebrow reveal">Who I Am</span>
+    <h2 class="section-h reveal">I turn complex problems<br>into elegant designs.</h2>
+
+    <div class="about-grid">
+      <div>
+        <div class="about-body reveal-left">
+          <p>Hey! I'm <strong>Aimon</strong> — a passionate UI/UX designer and student from Bangladesh. I'm obsessed with the intersection of aesthetics and function: where something looks stunning <em>and</em> works perfectly.</p>
+          <p>I believe the best design is <strong>invisible</strong>. It guides users so naturally they never have to think. That quiet confidence in a product — that's what I design for.</p>
+          <p>When I'm not designing, I'm studying, exploring new design trends, and pushing the boundaries of what's possible on screen.</p>
+        </div>
+        <div class="about-tags reveal-left">
+          <span class="about-tag">Figma</span>
+          <span class="about-tag">Adobe XD</span>
+          <span class="about-tag">Prototyping</span>
+          <span class="about-tag">User Research</span>
+          <span class="about-tag">Wireframing</span>
+          <span class="about-tag">Design Systems</span>
+          <span class="about-tag">Motion Design</span>
+          <span class="about-tag">HTML & CSS</span>
+        </div>
+      </div>
+
+      <div class="stats-grid reveal-right">
+        <div class="stat-box">
+          <div class="stat-n" data-count="10" data-suffix="+">0+</div>
+          <div class="stat-l">Projects Completed</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-n" data-count="100" data-suffix="%">0%</div>
+          <div class="stat-l">Passion & Dedication</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-n" data-count="5" data-suffix="★">0★</div>
+          <div class="stat-l">Client Satisfaction</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-n" data-count="2" data-suffix=" yrs">0 yrs</div>
+          <div class="stat-l">Design Experience</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SKILLS
+══════════════════════════════════════════ -->
+<section id="skills" class="section">
+  <div class="container section-pad">
+    <span class="eyebrow reveal">What I Do</span>
+    <h2 class="section-h reveal">My Design Toolkit</h2>
+    <p class="section-sub reveal">Every skill I've sharpened is a tool to make your product better.</p>
+
+    <div class="skills-grid">
+
+      <div class="sk-card reveal">
+        <div class="sk-card-glow" style="background:radial-gradient(circle at 50% 0%,rgba(124,92,252,.12),transparent 70%)"></div>
+        <div class="sk-icon" style="background:rgba(124,92,252,.15)">🎨</div>
+        <div class="sk-title">UI Design</div>
+        <div class="sk-desc">Visually stunning interfaces with intentional layouts, color systems, and typography that communicate clearly and create emotion.</div>
+        <div class="sk-level">
+          <div class="sk-bar"><div class="sk-fill" data-w="90" style="background:linear-gradient(90deg,#7c5cfc,#b45cf5)"></div></div>
+          <span class="sk-pct">90%</span>
+        </div>
+      </div>
+
+      <div class="sk-card reveal">
+        <div class="sk-card-glow" style="background:radial-gradient(circle at 50% 0%,rgba(252,92,245,.1),transparent 70%)"></div>
+        <div class="sk-icon" style="background:rgba(252,92,245,.15)">🧠</div>
+        <div class="sk-title">UX Research</div>
+        <div class="sk-desc">Deep user understanding through interviews, usability testing, and empathy mapping to design solutions grounded in real human behavior.</div>
+        <div class="sk-level">
+          <div class="sk-bar"><div class="sk-fill" data-w="82" style="background:linear-gradient(90deg,#fc5cf5,#b45cf5)"></div></div>
+          <span class="sk-pct">82%</span>
+        </div>
+      </div>
+
+      <div class="sk-card reveal">
+        <div class="sk-card-glow" style="background:radial-gradient(circle at 50% 0%,rgba(92,244,252,.1),transparent 70%)"></div>
+        <div class="sk-icon" style="background:rgba(92,244,252,.15)">⚡</div>
+        <div class="sk-title">Prototyping</div>
+        <div class="sk-desc">High-fidelity interactive prototypes in Figma that feel real — bringing ideas to life before a single line of code is written.</div>
+        <div class="sk-level">
+          <div class="sk-bar"><div class="sk-fill" data-w="88" style="background:linear-gradient(90deg,#5cf4fc,#7c5cfc)"></div></div>
+          <span class="sk-pct">88%</span>
+        </div>
+      </div>
+
+      <div class="sk-card reveal">
+        <div class="sk-card-glow" style="background:radial-gradient(circle at 50% 0%,rgba(252,210,92,.1),transparent 70%)"></div>
+        <div class="sk-icon" style="background:rgba(252,210,92,.15)">🏗️</div>
+        <div class="sk-title">Design Systems</div>
+        <div class="sk-desc">Scalable component libraries, design tokens, and documentation that give teams a consistent, unified product language.</div>
+        <div class="sk-level">
+          <div class="sk-bar"><div class="sk-fill" data-w="78" style="background:linear-gradient(90deg,#fcd25c,#fc5cf5)"></div></div>
+          <span class="sk-pct">78%</span>
+        </div>
+      </div>
+
+      <div class="sk-card reveal">
+        <div class="sk-card-glow" style="background:radial-gradient(circle at 50% 0%,rgba(124,92,252,.1),transparent 70%)"></div>
+        <div class="sk-icon" style="background:rgba(124,92,252,.12)">📱</div>
+        <div class="sk-title">Mobile Design</div>
+        <div class="sk-desc">Mobile-first thinking with thumb-friendly interactions, fluid native experiences, and deep understanding of iOS & Android patterns.</div>
+        <div class="sk-level">
+          <div class="sk-bar"><div class="sk-fill" data-w="85" style="background:linear-gradient(90deg,#7c5cfc,#5cf4fc)"></div></div>
+          <span class="sk-pct">85%</span>
+        </div>
+      </div>
+
+      <div class="sk-card reveal">
+        <div class="sk-card-glow" style="background:radial-gradient(circle at 50% 0%,rgba(92,244,252,.1),transparent 70%)"></div>
+        <div class="sk-icon" style="background:rgba(92,244,252,.12)">✨</div>
+        <div class="sk-title">Motion & Micro-interactions</div>
+        <div class="sk-desc">Purposeful animation that delights users, communicates state, and adds the layer of polish that separates good from great.</div>
+        <div class="sk-level">
+          <div class="sk-bar"><div class="sk-fill" data-w="74" style="background:linear-gradient(90deg,#5cf4fc,#fc5cf5)"></div></div>
+          <span class="sk-pct">74%</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     WORKS
+══════════════════════════════════════════ -->
+<section id="works" class="section">
+  <div class="container section-pad">
+    <span class="eyebrow reveal">Portfolio</span>
+    <h2 class="section-h reveal">Selected Works</h2>
+    <p class="section-sub reveal">Real projects. Real solutions. Real impact.</p>
+
+    <div class="works-grid">
+
+      <div class="work-card reveal">
+        <div class="work-label">Mobile App</div>
+        <div class="work-arrow">↗</div>
+        <div class="work-thumb" style="background:linear-gradient(135deg,#0d0521,#2d1b69)">
+          🛒
+          <div class="work-thumb-overlay"></div>
+        </div>
+        <div class="work-body">
+          <div class="work-tag">E-commerce · iOS & Android</div>
+          <div class="work-title">ShopEase — Shopping Reimagined</div>
+          <div class="work-desc">A seamless mobile shopping experience with AI-powered recommendations, smart filters, and a one-tap checkout that reduced cart abandonment by 40%.</div>
+          <div class="work-tools">
+            <span class="work-tool">Figma</span>
+            <span class="work-tool">Protopie</span>
+            <span class="work-tool">User Testing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="work-label">Web App</div>
+        <div class="work-arrow">↗</div>
+        <div class="work-thumb" style="background:linear-gradient(135deg,#0d1f3c,#1a3a6e)">
+          💊
+          <div class="work-thumb-overlay"></div>
+        </div>
+        <div class="work-body">
+          <div class="work-tag">Healthcare · Dashboard</div>
+          <div class="work-title">MediTrack — Health Dashboard</div>
+          <div class="work-desc">An accessible health monitoring dashboard for patients and doctors. WCAG 2.1 AA compliant, with real-time vitals, appointment scheduling, and secure messaging.</div>
+          <div class="work-tools">
+            <span class="work-tool">Figma</span>
+            <span class="work-tool">Accessibility Audit</span>
+            <span class="work-tool">Design System</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="work-label">Mobile App</div>
+        <div class="work-arrow">↗</div>
+        <div class="work-thumb" style="background:linear-gradient(135deg,#1f0d3c,#4a1a6e)">
+          📚
+          <div class="work-thumb-overlay"></div>
+        </div>
+        <div class="work-body">
+          <div class="work-tag">EdTech · Gamification</div>
+          <div class="work-title">LearnLoop — Study Companion</div>
+          <div class="work-desc">Gamified learning app with spaced repetition, social study groups, and progress tracking. Designed for students like me who need real motivation to study.</div>
+          <div class="work-tools">
+            <span class="work-tool">Figma</span>
+            <span class="work-tool">Adobe XD</span>
+            <span class="work-tool">Lottie</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="work-label">Branding</div>
+        <div class="work-arrow">↗</div>
+        <div class="work-thumb" style="background:linear-gradient(135deg,#1a1a0d,#3a3a1a)">
+          ☕
+          <div class="work-thumb-overlay"></div>
+        </div>
+        <div class="work-body">
+          <div class="work-tag">Branding · Visual Identity</div>
+          <div class="work-title">BrewLab — Café Brand Identity</div>
+          <div class="work-desc">Complete brand identity for a specialty coffee shop — logo, color system, typography, packaging, and a digital menu app all cohesively designed.</div>
+          <div class="work-tools">
+            <span class="work-tool">Figma</span>
+            <span class="work-tool">Illustrator</span>
+            <span class="work-tool">Brand Guide</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="work-label">Web Design</div>
+        <div class="work-arrow">↗</div>
+        <div class="work-thumb" style="background:linear-gradient(135deg,#0d1f2c,#1a3a4e)">
+          🏋️
+          <div class="work-thumb-overlay"></div>
+        </div>
+        <div class="work-body">
+          <div class="work-tag">Fitness · SaaS</div>
+          <div class="work-title">FitForge — Gym Management SaaS</div>
+          <div class="work-desc">Full SaaS product design for gym owners — member management, class scheduling, payment flows, and a companion mobile app for members.</div>
+          <div class="work-tools">
+            <span class="work-tool">Figma</span>
+            <span class="work-tool">Maze</span>
+            <span class="work-tool">Design System</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="work-label">UI Kit</div>
+        <div class="work-arrow">↗</div>
+        <div class="work-thumb" style="background:linear-gradient(135deg,#1f1a2c,#3a1a4e)">
+          🎯
+          <div class="work-thumb-overlay"></div>
+        </div>
+        <div class="work-body">
+          <div class="work-tag">Design System · Components</div>
+          <div class="work-title">AimoUI — Open Design System</div>
+          <div class="work-desc">My personal design system with 200+ components, dark/light modes, tokens, and documentation. Built to speed up any new project from day one.</div>
+          <div class="work-tools">
+            <span class="work-tool">Figma</span>
+            <span class="work-tool">Variables</span>
+            <span class="work-tool">Auto Layout</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PROCESS
+══════════════════════════════════════════ -->
+<section id="process" class="section">
+  <div class="container section-pad">
+    <span class="eyebrow reveal">How I Work</span>
+    <h2 class="section-h reveal">My Design Process</h2>
+    <p class="section-sub reveal">Every great design follows a rigorous process. Here's mine.</p>
+
+    <div class="process-steps">
+      <div class="ps reveal">
+        <div class="ps-num">01</div>
+        <div class="ps-title">Discover</div>
+        <div class="ps-desc">Understanding users, goals, and constraints through research, interviews, and competitive analysis.</div>
+      </div>
+      <div class="ps reveal">
+        <div class="ps-num">02</div>
+        <div class="ps-title">Define</div>
+        <div class="ps-desc">Synthesizing research into user personas, journey maps, and a clear problem statement to design for.</div>
+      </div>
+      <div class="ps reveal">
+        <div class="ps-num">03</div>
+        <div class="ps-title">Ideate</div>
+        <div class="ps-desc">Rapid sketching, crazy-8s, and wireframing to explore a wide range of solutions before committing.</div>
+      </div>
+      <div class="ps reveal">
+        <div class="ps-num">04</div>
+        <div class="ps-title">Design</div>
+        <div class="ps-desc">High-fidelity UI with a complete design system — every detail considered, every interaction mapped.</div>
+      </div>
+      <div class="ps reveal">
+        <div class="ps-num">05</div>
+        <div class="ps-title">Test & Iterate</div>
+        <div class="ps-desc">Usability testing with real users, analyzing data, and iterating until the experience feels effortless.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════════════ -->
+<section id="testimonials" class="section">
+  <div class="container section-pad">
+    <span class="eyebrow reveal">Kind Words</span>
+    <h2 class="section-h reveal">What People Say</h2>
+
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Aimon delivered a design that exceeded our expectations. His attention to detail and user-first thinking transformed our product completely."</div>
+        <div class="testi-author">
+          <div class="testi-av" style="background:linear-gradient(135deg,#7c5cfc,#fc5cf5)">RS</div>
+          <div>
+            <div class="testi-name">Rafiq S.</div>
+            <div class="testi-role">Startup Founder, Dhaka</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Working with Aimon was a pleasure. He asked the right questions, understood our users deeply, and delivered stunning work on time."</div>
+        <div class="testi-author">
+          <div class="testi-av" style="background:linear-gradient(135deg,#5cf4fc,#7c5cfc)">NK</div>
+          <div>
+            <div class="testi-name">Nadia K.</div>
+            <div class="testi-role">Product Manager</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"The design system Aimon built saves us hours every sprint. It's well-documented, beautifully crafted, and a joy to work with as a developer."</div>
+        <div class="testi-author">
+          <div class="testi-av" style="background:linear-gradient(135deg,#fc5cf5,#fcd25c)">TH</div>
+          <div>
+            <div class="testi-name">Tanvir H.</div>
+            <div class="testi-role">Frontend Developer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════ -->
+<section id="contact" class="section">
+  <div class="contact-glow"></div>
+  <div class="container section-pad">
+    <div class="contact-inner">
+      <span class="eyebrow reveal">Get In Touch</span>
+      <h2 class="section-h reveal">Let's build something<br>amazing together.</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Whether it's a product redesign, new app, or brand identity — I'd love to hear about it.</p>
+
+      <a href="mailto:aimon@email.com" class="contact-email reveal">aimon@email.com</a>
+
+      <!-- Contact Form -->
+      <div class="contact-form reveal">
+        <div id="form-success" class="form-success">
+          <div class="check">✅</div>
+          <h3 style="font-family:var(--font-d);font-size:1.5rem;margin-bottom:10px;">Message Sent!</h3>
+          <p style="color:var(--muted)">I'll get back to you within 24 hours. Talk soon!</p>
+        </div>
+
+        <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact" />
+          <p hidden><input name="bot-field" /></p>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="">Select a service…</option>
+                <option value="ui-design">UI Design</option>
+                <option value="ux-research">UX Research</option>
+                <option value="mobile-app">Mobile App Design</option>
+                <option value="web-design">Web Design</option>
+                <option value="design-system">Design System</option>
+                <option value="branding">Branding</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project, timeline, and budget…" required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="form-submit">Send Message →</button>
+        </form>
+      </div>
+
+      <div class="socials reveal">
+        <a href="#" class="soc-btn" title="Behance">𝔹</a>
+        <a href="#" class="soc-btn" title="Dribbble">⬤</a>
+        <a href="#" class="soc-btn" title="LinkedIn" style="font-size:.75rem;font-weight:700;">in</a>
+        <a href="#" class="soc-btn" title="Twitter/X" style="font-size:.8rem;font-weight:700;">𝕏</a>
+        <a href="#" class="soc-btn" title="GitHub" style="font-size:.8rem;">⌨</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer>
+  <span>© 2026 Md Shajedul Islam Aimon — All rights reserved.</span>
+  <span>Designed with ❤️ · Built with HTML, CSS & Three.js</span>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
